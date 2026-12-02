@@ -1,0 +1,11 @@
+node_modules
+.env
+.DS_Store
+*.log
+.mcp.json
+*.html
+*.zip
+*.py
+PADDING_ANALYSIS_REPORT.md
+frontend/src.zip
+.claude/
